@@ -1,3 +1,5 @@
+
+
 # Wafer
 
 An example Phoenix project showcasing how to use WhatsApp as a frontend for your Phoenix backend using the WhatsApp Business Platform.
@@ -34,6 +36,7 @@ Let's create a WhatsApp app for a co-working space that allows users to:
 
 To start your Phoenix server:
 
+- Start the Docker Compose PostgreSQL service with `docker compose up -d db`
 - Run `mix setup` to install and setup dependencies
 - Start Phoenix endpoint with `mix phx.server` or inside IEx with `iex -S mix phx.server`
 
